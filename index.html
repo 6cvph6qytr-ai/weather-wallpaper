@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather Wallpaper для macOS</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5e7; --accent:#0071e3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151517; --fg:#f5f5f7; --muted:#9a9aa0; --line:#2c2c2e; --accent:#4da3ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:72px 20px 80px; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; }
+  .hero { text-align:center; margin-bottom:44px; }
+  h1 { font-size:34px; letter-spacing:-0.025em; margin:18px 0 8px; }
+  .tagline { color:var(--muted); font-size:17px; margin:0; }
+  h2 { font-size:19px; margin:36px 0 10px; letter-spacing:-0.01em; }
+  ul { padding-left:22px; }
+  li { margin:7px 0; }
+  a { color:var(--accent); }
+  .links { display:flex; gap:14px; justify-content:center; margin-top:32px; flex-wrap:wrap; }
+  .links a { display:inline-block; padding:9px 18px; border:1px solid var(--line);
+             border-radius:10px; text-decoration:none; font-size:14px; }
+  footer { margin-top:56px; padding-top:22px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:13px; text-align:center; }
+  .icon { width:104px; height:104px; }
+</style>
+</head>
+<body>
+<main>
+
+<div class="hero">
+  <svg class="icon" viewBox="0 0 100 100" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#266cc4"/><stop offset="100%" stop-color="#9ecaec"/>
+      </linearGradient>
+    </defs>
+    <rect x="4" y="4" width="92" height="92" rx="22" fill="url(#sky)"/>
+    <circle cx="68" cy="32" r="11" fill="#fff4c8"/>
+    <ellipse cx="42" cy="64" rx="26" ry="15" fill="#ffffff"/>
+    <ellipse cx="30" cy="68" rx="16" ry="11" fill="#ffffff"/>
+  </svg>
+  <h1>Weather Wallpaper</h1>
+  <p class="tagline">Живые обои для macOS, которые повторяют погоду за вашим окном</p>
+</div>
+
+<p>Приложение берёт прогноз для вашего города и рисует небо в реальном времени. Идёт дождь - по экрану бегут струи с наклоном от ветра. Пошёл снег - хлопья качаются на переднем плане, а вдали метёт мелкая крупа. Ясным днём над вами глубокое синее небо, вечером закат, ночью звёзды и луна.</p>
+
+<p>Небо считает Metal прямо на видеокарте. Никаких видеофайлов: приложение весит пару мегабайт и почти не трогает батарею.</p>
+
+<h2>Что внутри</h2>
+<ul>
+  <li>Погода вашего города, автоматически или вручную</li>
+  <li>Семь сцен: ясно, переменная облачность, облачно, туман, дождь, снег, гроза</li>
+  <li>Рассвет, день, закат и ночь - сменяются вслед за солнцем</li>
+  <li>Значок в меню-баре с температурой</li>
+  <li>Несколько мониторов и запуск при входе в систему</li>
+</ul>
+
+<h2>Честно о главном</h2>
+<p>Обои живут на рабочем столе, под иконками. На экране блокировки macOS не разрешает сторонним приложениям рисовать анимацию - там останутся ваши обычные обои.</p>
+
+<div class="links">
+  <a href="privacy.html">Политика конфиденциальности</a>
+  <a href="support.html">Поддержка</a>
+</div>
+
+<footer>
+  © 2026 Андрей Короленко · <a href="mailto:korolenko.andrey.g@gmail.com">korolenko.andrey.g@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поддержка - Weather Wallpaper</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5e7; --accent:#0071e3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151517; --fg:#f5f5f7; --muted:#9a9aa0; --line:#2c2c2e; --accent:#4da3ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:48px 20px 80px; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 30px; letter-spacing:-0.02em; margin:0 0 6px; }
+  h2 { font-size: 19px; margin:34px 0 8px; letter-spacing:-0.01em; }
+  .date { color:var(--muted); font-size:14px; margin-bottom:34px; }
+  a { color:var(--accent); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .q { font-weight:600; margin:26px 0 4px; }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  .lang-en { color:var(--muted); }
+  .lang-en h1, .lang-en h2, .lang-en p, .lang-en li, .lang-en .q { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Поддержка</h1>
+<div class="date">Weather Wallpaper для macOS</div>
+
+<p>Напишите на <a href="mailto:korolenko.andrey.g@gmail.com">korolenko.andrey.g@gmail.com</a> - отвечаю обычно в течение пары дней. Если пишете об ошибке, укажите версию macOS и модель Mac, так быстрее разберусь.</p>
+
+<h2>Частые вопросы</h2>
+
+<div class="q">Обои не появились после установки</div>
+<p>Приложение живёт в меню-баре, значка в Dock у него нет. Найдите значок погоды справа в строке меню и проверьте, что галочка «Анимированные обои» стоит.</p>
+
+<div class="q">Показывает погоду не моего города</div>
+<p>Если вы пользуетесь VPN, определение по IP покажет город VPN-сервера. Откройте меню приложения → «Локация» → «Указать город» и введите свой город вручную.</p>
+
+<div class="q">Можно ли поставить такие обои на экран блокировки</div>
+<p>Нет. macOS не разрешает сторонним приложениям рисовать анимацию на экране блокировки - там останутся ваши обычные обои. Это ограничение системы, обойти его нельзя.</p>
+
+<div class="q">Сильно ли это сажает батарею</div>
+<p>Небо рисует видеокарта одним шейдером, без видеофайлов. Расход небольшой, но если хотите совсем ничего не тратить - снимите галочку «Анимированные обои», значок погоды в меню-баре продолжит работать.</p>
+
+<div class="q">Как включить конкретную погоду вручную</div>
+<p>Меню приложения → «Сцена» → выберите нужную. Там же «Время суток», если хочется закат в полдень. Чтобы вернуться к реальной погоде, выберите «Авто».</p>
+
+<div class="q">Как отменить подписку</div>
+<p>Меню  → «Системные настройки» → ваше имя → «Медиаматериалы и покупки» → «Подписки». Или в меню приложения нажмите «Подписка активна» - откроется тот же раздел.</p>
+
+<div class="q">Купил подписку, но на другом Mac её нет</div>
+<p>Откройте окно подписки в приложении и нажмите «Восстановить покупки». Важно войти под тем же Apple ID, с которого покупали.</p>
+
+<div class="q">Несколько мониторов</div>
+<p>Обои включаются на всех подключённых экранах. Если подключили монитор и на нём пусто, перезапустите приложение через меню → «Выйти».</p>
+
+<hr>
+
+<div class="lang-en">
+<h1>Support</h1>
+<div class="date">Weather Wallpaper for macOS</div>
+
+<p>Email <a href="mailto:korolenko.andrey.g@gmail.com">korolenko.andrey.g@gmail.com</a>. For bug reports please include your macOS version and Mac model.</p>
+
+<div class="q">I don't see the wallpaper</div>
+<p>The app lives in the menu bar and has no Dock icon. Find the weather icon in your menu bar and make sure "Анимированные обои" is checked.</p>
+
+<div class="q">Wrong city</div>
+<p>If you use a VPN, IP-based detection shows the VPN server's city. Open the menu → "Локация" → "Указать город" and enter your city manually.</p>
+
+<div class="q">Can I use this on the lock screen?</div>
+<p>No. macOS does not allow third-party apps to animate the lock screen. This is a system limitation.</p>
+
+<div class="q">Restoring a purchase</div>
+<p>Open the subscription window in the app and choose "Восстановить покупки", signed in with the same Apple ID used for the purchase.</p>
+</div>
+
+</main>
+</body>
+</html>

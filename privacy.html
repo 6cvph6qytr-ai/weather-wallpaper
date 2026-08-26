@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности - Weather Wallpaper</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5e7; --accent:#0071e3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151517; --fg:#f5f5f7; --muted:#9a9aa0; --line:#2c2c2e; --accent:#4da3ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:48px 20px 80px; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 30px; letter-spacing:-0.02em; margin:0 0 6px; }
+  h2 { font-size: 19px; margin:36px 0 10px; letter-spacing:-0.01em; }
+  .date { color:var(--muted); font-size:14px; margin-bottom:36px; }
+  p, li { color:var(--fg); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--line); margin:48px 0; }
+  .lang-en { color:var(--muted); }
+  .lang-en h1, .lang-en h2, .lang-en li, .lang-en p { color:inherit; }
+  code { background:rgba(127,127,127,.14); padding:1px 5px; border-radius:4px; font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Политика конфиденциальности</h1>
+<div class="date">Weather Wallpaper для macOS · обновлено 26 августа 2026</div>
+
+<p>Короткий ответ: приложение не собирает о вас никаких персональных данных, не имеет аккаунтов, аналитики и рекламы. Ниже - подробности.</p>
+
+<h2>Что приложение получает</h2>
+<p>Чтобы показать погоду вашего города, приложению нужны его координаты. Они определяются одним из способов, в таком порядке:</p>
+<ul>
+  <li>город, который вы указали вручную в меню приложения;</li>
+  <li>служба геолокации macOS - только если вы дали разрешение;</li>
+  <li>приблизительный город по IP-адресу - запасной путь, если первые два недоступны.</li>
+</ul>
+
+<h2>Куда уходят данные</h2>
+<p>Приложение обращается только к этим сервисам:</p>
+<ul>
+  <li><code>api.open-meteo.com</code> - прогноз погоды по координатам;</li>
+  <li><code>geocoding-api.open-meteo.com</code> - поиск координат по названию города, когда вы вводите город вручную;</li>
+  <li><code>ip-api.com</code> - приблизительный город по IP, только как запасной вариант.</li>
+</ul>
+<p>В эти сервисы уходят координаты или название города и больше ничего. Ни имени, ни почты, ни идентификаторов устройства приложение не передаёт, потому что не имеет их.</p>
+
+<h2>Что хранится на вашем компьютере</h2>
+<ul>
+  <li>выбранный город и его координаты;</li>
+  <li>настройки: включены ли обои, выбранная сцена и время суток, автозапуск;</li>
+  <li>дата первого запуска - чтобы посчитать пробный период.</li>
+</ul>
+<p>Всё это лежит только на вашем Mac и никуда не отправляется. Удаление приложения удаляет эти данные.</p>
+
+<h2>Чего приложение не делает</h2>
+<ul>
+  <li>не требует регистрации и не создаёт аккаунтов;</li>
+  <li>не использует аналитику, трекеры и рекламные сети;</li>
+  <li>не собирает историю, контакты, файлы и содержимое экрана;</li>
+  <li>не передаёт данные третьим лицам и ничего не продаёт.</li>
+</ul>
+
+<h2>Подписка</h2>
+<p>Оплату целиком обрабатывает Apple. Мы не видим и не храним ваши платёжные данные. Управлять подпиской и отменить её можно в настройках Apple ID.</p>
+
+<h2>Дети</h2>
+<p>Приложение не предназначено специально для детей и не собирает данные ни о ком, включая детей.</p>
+
+<h2>Изменения</h2>
+<p>Если политика изменится, новая версия появится на этой странице с новой датой.</p>
+
+<h2>Связь</h2>
+<p>Вопросы - на почту <a href="mailto:korolenko.andrey.g@gmail.com">korolenko.andrey.g@gmail.com</a>.</p>
+
+<hr>
+
+<div class="lang-en">
+<h1>Privacy Policy</h1>
+<div class="date">Weather Wallpaper for macOS · updated 26 August 2026</div>
+
+<p>Short version: the app collects no personal data, has no accounts, no analytics and no advertising.</p>
+
+<h2>What the app needs</h2>
+<p>To show weather for your city, the app needs its coordinates, resolved in this order: the city you set manually, macOS location services (only with your permission), or an approximate city from your IP address as a fallback.</p>
+
+<h2>Where data goes</h2>
+<p>The app contacts only <code>api.open-meteo.com</code> (forecast), <code>geocoding-api.open-meteo.com</code> (city lookup) and <code>ip-api.com</code> (approximate city by IP, fallback only). It sends coordinates or a city name, nothing else. No names, emails or device identifiers are transmitted, because the app never has them.</p>
+
+<h2>Stored on your Mac</h2>
+<p>Your chosen city and coordinates, app settings, and the first-launch date used to count the trial period. All of it stays on your Mac. Deleting the app deletes this data.</p>
+
+<h2>What the app never does</h2>
+<p>No sign-up, no analytics or trackers, no ad networks, no access to your history, contacts, files or screen contents, and no sharing or selling of data to third parties.</p>
+
+<h2>Subscription</h2>
+<p>Payments are handled entirely by Apple. We never see or store your payment details. Manage or cancel your subscription in your Apple ID settings.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:korolenko.andrey.g@gmail.com">korolenko.andrey.g@gmail.com</a></p>
+</div>
+
+</main>
+</body>
+</html>
